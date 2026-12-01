@@ -48,7 +48,7 @@ spec:
     spec:
       containers:
       - name: mongodb
-        image: chanakyasrc/mongodb:1.0.0
+        image: chanakyasrc/mongodb:1.0.0 
         volumeMounts:
         - name: mongodb
           mountPath: /data/db
