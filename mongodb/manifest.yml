@@ -3,7 +3,7 @@ kind: Service
 metadata:
   name: mongodb-headless
   namespace: roboshop
-  labesl:
+  labels:
     project: roboshop
     tier: db
     component: mongodb
